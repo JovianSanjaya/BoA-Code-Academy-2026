@@ -1,4 +1,4 @@
-# Bank Of America Code Academy 2026 Bond Trade Simulation Dashboard
+# Bond Trade Simulation Dashboard
 
 Note : the data here is artifiicial and only used for bond trade simulation
 
